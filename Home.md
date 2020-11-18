@@ -18,4 +18,9 @@ and you're done The Config Stuff will be guided but if you want to you can also 
 /home/§USER/Documents/Projects/.Config
 and place the config.json in it - that's it.
 
+
+As Advanced User you can go Into the Script itself and Change the cfgf and cfgd Variables
+-CFGF is the Config.json File path
+-CFGD is the .Config Directory path
+
 You can now use the ProjectManager from within the terminal by typing pmgr
