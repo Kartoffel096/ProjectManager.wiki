@@ -19,7 +19,8 @@ and you're done The Config Stuff will be guided but if you want to you can also 
 and place the config.json in it - that's it.
 
 
-As Advanced User you can go Into the Script itself and Change the cfgf and cfgd Variables
+
+_As Advanced User you can go Into the Script itself and Change the cfgf and cfgd Variables_
 - CFGF is the Config.json File path
 - CFGD is the .Config Directory path
 
